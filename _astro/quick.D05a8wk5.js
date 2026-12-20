@@ -1,0 +1,1 @@
+import{d as e,g as t,m as n,v as r}from"./document.CPiWJ6m_.js";var i=t=>n(e({...t,notes:``})),a=e=>e&&!t(e)?{id:e.id,mark:i(e),name:r(e)}:null;export{a as n,i as t};

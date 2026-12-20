@@ -1,0 +1,10 @@
+html{--die-win:url("/dice/ankh.svg");--die-crit:url("/dice/ankh-crit.svg");--die-messy:url("/dice/ankh-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='brujah']{--die-win:url("/dice/brujah.svg");--die-crit:url("/dice/brujah-crit.svg");--die-messy:url("/dice/brujah-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='ventrue']{--die-win:url("/dice/ventrue.svg");--die-crit:url("/dice/ventrue-crit.svg");--die-messy:url("/dice/ventrue-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='gangrel']{--die-win:url("/dice/gangrel.svg");--die-crit:url("/dice/gangrel-crit.svg");--die-messy:url("/dice/gangrel-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='malkavian']{--die-win:url("/dice/malkavian.svg");--die-crit:url("/dice/malkavian-crit.svg");--die-messy:url("/dice/malkavian-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='nosferatu']{--die-win:url("/dice/nosferatu.svg");--die-crit:url("/dice/nosferatu-crit.svg");--die-messy:url("/dice/nosferatu-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='toreador']{--die-win:url("/dice/toreador.svg");--die-crit:url("/dice/toreador-crit.svg");--die-messy:url("/dice/toreador-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='tremere']{--die-win:url("/dice/tremere.svg");--die-crit:url("/dice/tremere-crit.svg");--die-messy:url("/dice/tremere-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='caitiff']{--die-win:url("/dice/caitiff.svg");--die-crit:url("/dice/caitiff-crit.svg");--die-messy:url("/dice/caitiff-messy.svg");--die-beast:url("/dice/skull.svg")}
+html[data-dice='thin-blood']{--die-win:url("/dice/thin-blood.svg");--die-crit:url("/dice/thin-blood-crit.svg");--die-messy:url("/dice/thin-blood-messy.svg");--die-beast:url("/dice/skull.svg")}
